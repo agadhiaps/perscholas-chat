@@ -8,8 +8,10 @@
     "start": "next start -p 3000"
   },
   "dependencies": {
+    "@sls-next/serverless-component": "^3.7.0",
     "next": "13.4.10",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "serverless": "^4.23.0"
   }
 }
