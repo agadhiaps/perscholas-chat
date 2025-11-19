@@ -1,0 +1,15 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - npm ci
+  build:
+    commands:
+      - npm run build
+      - xcopy /E /I .next\static .next\standalone\static
+      - Compress-Archive -Path .next\standalone\* -DestinationPath nextjs-lambda.zip
+artifacts:
+  files:
+    - nextjs-lambda.zip
