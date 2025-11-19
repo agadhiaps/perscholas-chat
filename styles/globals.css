@@ -1,0 +1,47 @@
+:root{
+  --brand:#2E2B88;
+  --accent:#00A99D;
+  --muted:#6b7280;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+html,body,#__next{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#111827;
+}
+.site-header{
+  background:linear-gradient(90deg,var(--brand), #3b3aa0);
+  padding:18px 24px;
+  color:white;
+}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{height:48px}
+.tag{margin:0;color:rgba(255,255,255,0.85)}
+.container{display:flex;gap:24px;padding:28px;max-width:1100px;margin:18px auto}
+.left{flex:0 0 360px}
+.right{flex:1;min-width:0}
+.course-list{display:flex;flex-direction:column;gap:12px}
+.course-card{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 1px 4px rgba(16,24,40,0.06);display:flex;justify-content:space-between;align-items:center}
+.course-title{font-weight:600}
+.course-meta{color:var(--muted);font-size:13px}
+.apply{background:var(--accent);color:white;border:none;padding:8px 10px;border-radius:6px;cursor:pointer}
+.chat-root{display:flex;flex-direction:column;gap:12px;height:520px;border-radius:8px;background:var(--card);padding:12px;box-shadow:0 1px 6px rgba(16,24,40,0.06)}
+.messages{flex:1;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:78%;padding:8px 10px;border-radius:8px}
+.msg.bot{align-self:flex-start;background:#eef2ff}
+.msg.me{align-self:flex-end;background:#dcfce7}
+.author{font-size:12px;color:var(--muted);margin-bottom:4px}
+.text{white-space:pre-wrap}
+.input-row{display:flex;gap:8px}
+.input-row input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+.input-row button{padding:10px 14px;border-radius:8px;border:none;background:var(--brand);color:white;cursor:pointer}
+.site-footer{text-align:center;padding:20px;color:var(--muted)}
+
+@media (max-width:900px){
+  .container{flex-direction:column}
+  .left{flex:unset}
+}
